@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="color-scheme" content="light dark">
 <title>Jess Hester, software engineer</title>
-<meta name="description" content="Software engineer building data platforms, search, and semantic layers. Previously at Netflix and SpaceX. Taking on select consulting work.">
+<meta name="description" content="Software engineer building data platforms and the infrastructure that lets AI agents use them safely. Previously at Netflix and SpaceX. Taking on select consulting work.">
 <link rel="icon" href="data:,">
 <style>
   :root {
@@ -189,6 +189,38 @@
     outline-offset: -1.5px;
   }
 
+  .text ul.projects {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    border-top: 1px solid var(--rule);
+  }
+
+  .projects li {
+    margin: 0;
+    padding: 0.9rem 0;
+    border-bottom: 1px solid var(--rule);
+  }
+
+  .projects .project-name {
+    margin: 0;
+    font-weight: 600;
+  }
+
+  .project-year {
+    margin-left: 0.5rem;
+    font-weight: 400;
+    font-size: 0.875rem;
+    color: var(--graphite);
+    font-variant-numeric: tabular-nums;
+  }
+
+  .projects .project-note {
+    margin: 0.25rem 0 0;
+    font-size: 0.9375rem;
+    line-height: 1.5;
+  }
+
   .contact {
     font-size: 1.125rem;
   }
@@ -214,26 +246,43 @@
 
   <header class="masthead">
     <h1>Jess Hester</h1>
-    <p class="lede">Software engineer. I build data platforms, search, and semantic layers.</p>
+    <p class="lede">Software engineer. I build data platforms, and the infrastructure that lets AI agents use them safely.</p>
   </header>
 
   <main>
     <section class="block text" aria-labelledby="about">
       <h2 id="about">About</h2>
-      <p>I was most recently at Netflix, where I co-designed the AI infrastructure for the company's semantic layer and built the MCP server that gives AI agents access to metrics and dimensions, with access controls. Before that, I spent six years on Netflix's internal data portal, including search across roughly 100 million entities.</p>
-      <p>Earlier, at SpaceX, I worked on telemetry systems and ground software. I co-designed and built a fault-tolerant pad control system for Starship test missions. I was test lead and a mission control operator on several development Dragon missions.</p>
+      <p>Most recently I was at Netflix, where I co-designed the AI infrastructure for the company's semantic layer and built an MCP server to give internal users agentic access to data-backed metrics. Before that, I worked on the internal Data Portal back end, primarily building and operating a 100M entity search index and a federated GraphQL interface for users to search metadata and interact with the data platform at large.</p>
+      <p>Prior to Netflix, I was an engineer at SpaceX on the flight software team. Initially I focused on flight software verification and validation. I co-built and ran the automation harness we used for software development and integration testing with hardware in and out of the loop. We used this system to verify flight software artifacts for missions, up to and including running final software checkouts on the vehicle at the launch pad. I was also test lead and a mission control operator on several development Dragon missions. Later I moved to telemetry systems and ground software. My final project was working with a small team to create the fault-tolerant pad control system for Starship missions.</p>
+      <p>My focus shifted to AI safety when I was building the MCP server at Netflix. Once agents were being used in critical workflows, how could we prove that the results they produced were accurate, reliable, and safe to act on? I approach AI safety as a concrete engineering problem with thorough evaluation tooling to both verify known capabilities and test what else agents may be capable of. Verifying flight software meant defining what the system had to do, testing against that in the most flight-like way possible, and checking it one last time on the vehicle before it flew. AI systems deserve the same discipline.</p>
     </section>
 
     <section class="block text" aria-labelledby="consulting">
       <h2 id="consulting">Consulting</h2>
       <p>I'm taking on a small number of consulting engagements. Good fits:</p>
       <ul>
+        <li>Giving AI agents access to internal data and tools, with access controls built in from the start</li>
         <li>Semantic layers and metrics platforms, including connecting them to BI tools and AI agents</li>
         <li>Search and indexing over large metadata catalogs</li>
         <li>Telemetry and data pipelines that keep working when the connection doesn't</li>
         <li>Python and JavaScript backends, and the test automation around them</li>
       </ul>
     </section>
+
+    <!-- Projects: hidden until there's a first project. To show it, delete
+         these three lines and the "end of hidden" line after </section>.
+         Copy one <li> per project, newest first.
+    <section class="block text" aria-labelledby="projects">
+      <h2 id="projects">Projects</h2>
+      <ul class="projects">
+        <li>
+          <p class="project-name"><a href="https://example.com">[Project name]</a> <span class="project-year">2027</span></p>
+          <p class="project-note">[One line on what it is and why I built it.]</p>
+        </li>
+      </ul>
+    </section>
+    end of hidden Projects section -->
+
 
     <section class="block" aria-labelledby="career">
       <h2 id="career">Where I've worked</h2>
@@ -251,9 +300,9 @@
       <ol class="timeline">
         <li class="role">
           <div>
-            <p class="role-name">SpaceX, Software Test Engineer</p>
+            <p class="role-name">SpaceX, Flight Software Verification</p>
             <p class="role-dates">Jul 2013 to Feb 2016</p>
-            <p class="role-note">Test automation and flight software verification. Test lead and secondary mission control operator on several development Dragon missions.</p>
+            <p class="role-note">Built and ran the avionics software integration test harness, verified flight software artifacts for missions, and did final software checkouts on the vehicle at the launch pad. Test lead and secondary mission control operator on several development Dragon missions.</p>
           </div>
           <div class="track" aria-hidden="true">
             <div class="bar" style="--l: 3.571%; --w: 18.71%"></div>

@@ -33,4 +33,4 @@ Auto-deploy via Cloudflare Workers Builds is configured — pushing to `main` tr
 - The experience wording on the page was chosen deliberately for accuracy. Don't strengthen or broaden claims about past work without asking.
 - The career timeline is drawn to scale from 2013 to 2027, using percentages: `left = (start - 2013) / 14` and `width = (end - start) / 14`, with dates as decimal years. Recompute these if any dates change.
 - Colors are tokens on `:root`. The site is dark-only (no light mode). Keep text contrast at WCAG AA or better when changing them.
-- Commit with the GitHub noreply email, not a personal address.
+- Commit as `jess@jesshester.com` (already set as this repo's git `user.email`).
