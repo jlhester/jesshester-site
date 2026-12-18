@@ -1,6 +1,6 @@
 # jesshester-site
 
-Personal consulting site for jesshester.com. One static page, no build step, no JavaScript.
+Personal site for jesshester.com. One static page, no build step, no JavaScript.
 
 ## Layout
 
